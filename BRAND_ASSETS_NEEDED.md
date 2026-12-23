@@ -1,6 +1,6 @@
 # ShineBoldBeauty asset and store data brief
 
-The project had no production photography or logo files. The brand presentation also shows three logo concepts without a final supplied logo export, and labels its slide imagery as placeholders. The site now uses locally stored Unsplash editorial portraits and Pexels category imagery to make its Lashes and Wigs pages visually relevant. These are illustrative stock photos only; they do not depict or verify ShineBold products or current stock.
+The project had no production photography or final logo files. The site now uses several cropped visuals from the ShineBoldBeauty brand presentation alongside Pexels and Unsplash photos. The deck identifies its slide photos as presentation placeholders, and its logo pages show three concepts without a final selected production export. Presentation visuals establish the intended brand art direction; they do not verify actual product stock, final packaging, or available styles.
 
 ## Photography to commission or provide
 
@@ -20,6 +20,14 @@ Supply web-ready AVIF/WebP files and licensed originals. Keep the model, hair te
 - `curly-hair-editorial.jpg` — [Chris Mac on Unsplash](https://unsplash.com/photos/a-person-with-curly-hair-RYSzRfcyE44), textured-hair portrait.
 - `beauty-portrait-editorial.jpg` — [Jay Soundo on Unsplash](https://unsplash.com/photos/a-woman-in-a-black-top-posing-for-a-picture-9KuH5HGX3Og), close beauty portrait.
 - `pink-beauty-editorial.jpg` — [Unsplash portrait](https://unsplash.com/photos/a-woman-in-a-pink-dress-posing-for-a-picture-2VOklgvMxnw), blush-toned beauty portrait.
+
+## Brand presentation visuals
+
+These locally cropped images come from the ShineBoldBeauty Brand Presentation PDF, which describes its slide imagery as placeholders. They are used as brand concept imagery on the collection cards and category pages, not as proof of current products or final packaging.
+
+- `brand-lash-eye.jpg`, `brand-lash-tray.jpg`, and `brand-lash-style.jpg` — cropped from the lash brand flagship concept on page 17.
+- `brand-wig-bundle.jpg`, `brand-wig-extensions.jpg`, and `brand-wig-detail.jpg` — cropped from the wig brand flagship concept on page 18. These show hair bundles and packaging concepts, not a confirmed wig SKU.
+- `brand-campaign-portrait.jpg`, `brand-campaign-eye.jpg`, `brand-campaign-model.jpg`, and `brand-campaign-lashes.jpg` — presentation social template imagery on page 41. The existing site does not use these as product images.
 
 ## Temporary category image credits
 

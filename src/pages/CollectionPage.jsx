@@ -5,21 +5,22 @@ import Button from '../components/ui/Button.jsx';
 
 const collectionImages = {
   lashes: [
+    { src: 'brand-lash-eye.jpg', alt: 'Close-up concept beauty image from the brand presentation showing long lashes', note: 'THE LASH LOOK' },
+    { src: 'brand-lash-tray.jpg', alt: 'Branded lash presentation concept showing several lash cluster lengths in a case', note: 'LASH LENGTHS' },
+    { src: 'brand-lash-style.jpg', alt: 'Lash cluster concept image from the brand presentation', note: 'LASH CLUSTERS' },
     { src: 'lashes-pink-pair.jpg', alt: 'Pair of false lashes arranged on a soft pink background', note: 'LASH SET' },
     { src: 'lashes-flatlay-tweezers.jpg', alt: 'False lashes beside precision tweezers', note: 'LASH DETAIL' },
     { src: 'lashes-pink-packaging.jpg', alt: 'Several false lash boxes arranged together', note: 'LASH PACKAGING' },
     { src: 'beauty-campaign.jpg', alt: 'Close-up beauty portrait with expressive eye makeup and lashes', note: 'THE FINISHED LOOK' },
     { src: 'lashes-application.jpg', alt: 'False lash application with tweezers', note: 'APPLICATION' },
-    { src: 'lashes-professional.jpg', alt: 'Close-up professional lash application', note: 'BEAUTY DETAIL' },
-    { src: 'lashes-flatlay-pair.jpg', alt: 'False lash styles displayed on a light surface', note: 'LASH INSPIRATION' },
   ],
   wigs: [
+    { src: 'brand-wig-bundle.jpg', alt: 'Branded hair bundle concept presentation in a chocolate and blush box', note: 'BRAND CONCEPT' },
+    { src: 'brand-wig-extensions.jpg', alt: 'Dark hair bundles shown with blush ribbons in the brand presentation', note: 'HAIR TEXTURE' },
+    { src: 'brand-wig-detail.jpg', alt: 'Close-up of a dark hair bundle with branded wrap from the concept presentation', note: 'TEXTURE DETAIL' },
     { src: 'wig-brunette-mannequin.jpg', alt: 'Long brunette wig displayed on a mannequin', note: 'BRUNETTE LENGTH' },
     { src: 'wig-blonde-mannequin.jpg', alt: 'Blonde wig displayed on a mannequin', note: 'BLONDE STYLE' },
-    { src: 'wig-styled-mannequin.jpg', alt: 'Wig being styled on a mannequin head', note: 'STYLING DETAIL' },
     { src: 'wig-collection-shop.jpg', alt: 'A woman browsing a display of wigs in several styles', note: 'STYLE OPTIONS' },
-    { src: 'curly-hair-editorial.jpg', alt: 'Beauty portrait showing voluminous textured curls', note: 'CURL TEXTURE' },
-    { src: 'wig-stylist.jpg', alt: 'Stylist arranging wigs on display mannequins', note: 'WIG CRAFT' },
   ],
 };
 
@@ -27,13 +28,13 @@ const collections = {
   lashes: {
     eyebrow: 'THE LASH COLLECTION', title: 'A little more', accent: 'you.',
     description: 'Explore statement-making lashes selected to complement your style and bring your beauty look to life.',
-    image: '/assets/images/lashes-pink-pair.jpg', imageAlt: 'Pair of false lashes arranged on a soft pink background',
+    image: '/assets/images/brand-lash-eye.jpg', imageAlt: 'Lash campaign concept image from the ShineBoldBeauty brand presentation',
     statement: 'Find your lash look.', category: 'Lashes, chosen around your style.',
   },
   wigs: {
     eyebrow: 'THE WIG COLLECTION', title: 'Make room for', accent: 'bold.',
     description: 'Discover luxurious wigs chosen to celebrate your individuality and help you feel confident in every look.',
-    image: '/assets/images/wig-brunette-mannequin.jpg', imageAlt: 'Long brunette wig displayed on a mannequin',
+    image: '/assets/images/brand-wig-bundle.jpg', imageAlt: 'ShineBoldBeauty wig and hair bundle packaging concept from the brand presentation',
     statement: 'Your hair. Your expression.', category: 'Explore luxurious wigs.',
   },
 };
@@ -53,7 +54,7 @@ export default function CollectionPage({ type }) {
     <section className="collection-gallery" aria-labelledby="collection-gallery-title" data-reveal>
       <div className="collection-gallery-heading">
         <div><p className="eyebrow"><span/> {type === 'lashes' ? 'LASH DETAILS & LOOKS' : 'TEXTURE, LENGTH & STYLE'}</p><h2 id="collection-gallery-title">Explore the<br/><em>{type === 'lashes' ? 'lash details.' : 'many looks.'}</em></h2></div>
-        <p>Visual inspiration for your next look. Images show category examples and may not represent current ShineBoldBeauty products.</p>
+        <p>Visual inspiration from the brand presentation and category examples. Concept images are not confirmation of current product stock or final packaging.</p>
       </div>
       <div className={`collection-gallery-grid collection-gallery-${type}`}>
         {collectionImages[type].map((item, index) => <figure className="collection-gallery-item" key={item.src}>

@@ -8,8 +8,8 @@ export const products = [
     artTitle: 'LASHES',
     artDetail: 'YOUR LOOK · YOUR WAY',
     artMark: '01',
-    image: '/assets/images/lashes-pink-pair.jpg',
-    imageAlt: 'False lash set arranged on a blush pink background',
+    image: '/assets/images/brand-lash-tray.jpg',
+    imageAlt: 'Lash cluster presentation concept from the ShineBoldBeauty brand deck',
     tone: 'pink',
   },
   {
@@ -21,8 +21,8 @@ export const products = [
     artTitle: 'WIGS',
     artDetail: 'CONFIDENCE IN EVERY LOOK',
     artMark: '02',
-    image: '/assets/images/wig-collection-shop.jpg',
-    imageAlt: 'Wig display showing several styles and textures',
+    image: '/assets/images/brand-wig-bundle.jpg',
+    imageAlt: 'ShineBoldBeauty hair bundle packaging concept from the brand deck',
     tone: 'cream',
   },
 ];
