@@ -1,0 +1,28 @@
+export const products = [
+  {
+    id: 'lashes',
+    name: 'ShineBold Lashes',
+    category: 'THE LASH COLLECTION',
+    action: 'EXPLORE LASHES',
+    label: 'SHINEBOLD LASHES',
+    artTitle: 'LASHES',
+    artDetail: 'YOUR LOOK · YOUR WAY',
+    artMark: '01',
+    image: '/assets/images/lashes-pink-pair.jpg',
+    imageAlt: 'False lash set arranged on a blush pink background',
+    tone: 'pink',
+  },
+  {
+    id: 'wigs',
+    name: 'ShineBold Wigs',
+    category: 'THE WIG COLLECTION',
+    action: 'EXPLORE WIGS',
+    label: 'SHINEBOLD WIGS',
+    artTitle: 'WIGS',
+    artDetail: 'CONFIDENCE IN EVERY LOOK',
+    artMark: '02',
+    image: '/assets/images/wig-collection-shop.jpg',
+    imageAlt: 'Wig display showing several styles and textures',
+    tone: 'cream',
+  },
+];
